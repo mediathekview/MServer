@@ -73,7 +73,9 @@ public final class ZdfConstants {
 
   static {
     PARTNER_TO_SENDER.put("ZDFinfo", Sender.ZDF_INFO);
+    PARTNER_TO_SENDER.put("Info", Sender.ZDF_INFO);
     PARTNER_TO_SENDER.put("ZDFneo", Sender.ZDF_NEO);
+    PARTNER_TO_SENDER.put("Neo", Sender.ZDF_NEO);
     PARTNER_TO_SENDER.put("ZDF", Sender.ZDF);
     PARTNER_TO_SENDER.put("EMPTY", Sender.ZDF);
     PARTNER_TO_SENDER.put("ZDFtivi", Sender.ZDF_TIVI);
