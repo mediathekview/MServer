@@ -75,8 +75,8 @@ public final class ZdfConstants {
   public static final Map<String, String> SPECIAL_COLLECTION_IDS = new HashMap<>();
 
   static {
-    PARTNER_TO_SENDER.put("ZDFinfo", Const.ZDF_INFO);
-    PARTNER_TO_SENDER.put("ZDFneo", Const.ZDF_NEO);
+    PARTNER_TO_SENDER.put("Info", Const.ZDF_INFO);
+    PARTNER_TO_SENDER.put("Neo", Const.ZDF_NEO);
     PARTNER_TO_SENDER.put("ZDF", Const.ZDF);
     PARTNER_TO_SENDER.put("EMPTY", Const.ZDF);
     PARTNER_TO_SENDER.put("ZDFtivi", Const.ZDF_TIVI);
