@@ -16,7 +16,7 @@ public final class SrConstants {
    * URL für Archivseite einer Sendung
    * Parameter: Kürzel der Sendung, Seitennummer
    */
-  public static final String URL_SHOW_ARCHIVE_PAGE = "http://www.sr-mediathek.de/index.php?seite=10&sen=%s&s=%s";
+  public static final String URL_SHOW_ARCHIVE_PAGE = "https://www.sr-mediathek.de/index.php?seite=10&sen=%s&s=%s";
   
   /**
    * URL für die Detailseite eines Films
