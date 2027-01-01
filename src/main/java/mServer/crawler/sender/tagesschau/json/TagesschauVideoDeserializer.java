@@ -38,7 +38,7 @@ public class TagesschauVideoDeserializer implements JsonDeserializer<List<DatenF
   private static final String ATTRIBUTE_MIMETYPE = "mimeType";
   private static final String ATTRIBUTE_URL = "url";
   private static final String ATTRIBUTE_LINK = "link";
-  private static final String[] SUPPORTED_MIME_TYPES = new String[] { "video/mp4" };
+  private static final String[] SUPPORTED_MIME_TYPES = { "video/mp4" };
 
   private static final DateTimeFormatter DATE_FORMAT
           = DateTimeFormatter.ofPattern("dd.MM.yyyy");
@@ -104,7 +104,7 @@ public class TagesschauVideoDeserializer implements JsonDeserializer<List<DatenF
         String dateValue = date.format(DATE_FORMAT);
         String timeValue = date.format(TIME_FORMAT);
 
-        DatenFilm film = new DatenFilm(Const.TAGESSCHAU24, topic.orElse(""), website, title.orElse(""), urls.get(Qualities.NORMAL), "",
+        DatenFilm film = new DatenFilm(Const.ARD, topic.orElse(""), website, title.orElse(""), urls.get(Qualities.NORMAL), "",
                 dateValue, timeValue, duration.orElse(0), "");
 
         if (urls.containsKey(Qualities.SMALL)) {
@@ -127,12 +127,12 @@ public class TagesschauVideoDeserializer implements JsonDeserializer<List<DatenF
       String datePart = m.group(1).replaceAll("\\s+", " ").trim();
       try {
         return Optional.of(LocalDate.parse(datePart, GERMAN_LONG));
-      } catch (DateTimeParseException ignored) {
+      } catch (DateTimeParseException _) {
         // try other conversion
       }
       try {
         return Optional.of(LocalDate.parse(datePart, GERMAN_LONG_NO_SPACE));
-      } catch (DateTimeParseException ignored) {
+      } catch (DateTimeParseException _) {
         // try other conversion
       }
       try {
