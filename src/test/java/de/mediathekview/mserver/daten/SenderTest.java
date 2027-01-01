@@ -15,7 +15,7 @@ class SenderTest {
 
   @Test
   void pruefeAnzahlBekannterSender() {
-    assertThat(Sender.getSenderNamen()).hasSize(39);
+    assertThat(Sender.getSenderNamen()).hasSize(40);
   }
 
   @Test
