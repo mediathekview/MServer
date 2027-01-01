@@ -84,6 +84,7 @@ public class FilmeSuchen {
     
     if (crawlerList.contains("ARD")) {
       mediathekListe.add(new ArdCrawler(this, 0));
+      mediathekListe.add(new TagesschauCrawler(this, 1));
     }
     if (crawlerList.contains("ZDF")) {
       mediathekListe.add(new ZdfCrawler(this, 0));
@@ -120,10 +121,6 @@ public class FilmeSuchen {
     if (crawlerList.contains("PHONIX")) {
       mediathekListe.add(new PhoenixCrawler(this, 0));
     }
-    if (crawlerList.contains("TAGESSCHAU")) {
-      mediathekListe.add(new TagesschauCrawler(this, 1));
-    }
-  
   }
 
   public static String[] getNamenSender() {
