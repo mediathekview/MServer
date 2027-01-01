@@ -37,7 +37,7 @@ public class TagesschauVideoDeserializer implements JsonDeserializer<List<Film>>
   private static final String ATTRIBUTE_MIMETYPE = "mimeType";
   private static final String ATTRIBUTE_URL = "url";
   private static final String ATTRIBUTE_LINK = "link";
-  private static final String[] SUPPORTED_MIME_TYPES = new String[] { "video/mp4" };
+  private static final String[] SUPPORTED_MIME_TYPES = {"video/mp4"};
 
   private static final Pattern LONG_MONTH_PATTERN =
       Pattern.compile("(\\d{1,2}(?:\\.|\\s)\\s*[A-Za-zÄÖÜäöüß]+\\s+\\d{4})");
@@ -103,7 +103,7 @@ public class TagesschauVideoDeserializer implements JsonDeserializer<List<Film>>
         final Film film =
             new Film(
                 UUID.randomUUID(),
-                Sender.TAGESSCHAU24,
+                Sender.ARD,
                 title.orElse(""),
                 topic.orElse(""),
                 date.orElse(LocalDateTime.now()),
@@ -138,12 +138,12 @@ public class TagesschauVideoDeserializer implements JsonDeserializer<List<Film>>
       String datePart = m.group(1).replaceAll("\\s+", " ").trim();
       try {
         return Optional.of(LocalDate.parse(datePart, GERMAN_LONG));
-      } catch (DateTimeParseException ignored) {
+      } catch (DateTimeParseException _) {
         // try other conversion
       }
       try {
         return Optional.of(LocalDate.parse(datePart, GERMAN_LONG_NO_SPACE));
-      } catch (DateTimeParseException ignored) {
+      } catch (DateTimeParseException _) {
         // try other conversion
       }
       try {

@@ -35,7 +35,7 @@ class TagesschauVideoDeserializerTest {
     assertEquals(1, actual.size());
     AssertFilm.assertEquals(
         actual.getFirst(),
-        Sender.TAGESSCHAU24,
+        Sender.ARD,
         "tagesschau vor 20 Jahren",
         "tagesschau vor 20 Jahren, 30. Januar 2006",
         LocalDateTime.of(2006, 1, 30, 20, 0, 0),
