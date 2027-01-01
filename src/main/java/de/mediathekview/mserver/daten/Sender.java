@@ -33,6 +33,7 @@ public enum Sender {
   SRF("SRF"),
   SRF_PODCAST("SRF.Podcast"),
   SWR("SWR"),
+  TAGESSCHAU("Tagesschau"),
   TAGESSCHAU24("tagesschau24"),
   WDR("WDR"),
   WDR_COSMO("WDR COSMO"),
