@@ -65,6 +65,7 @@ public class Const {
     public static final String SRF = "SRF";
     public static final String SRF_PODCAST = "SRF.Podcast";
     public static final String SWR = "SWR";
+    public static final String TAGESSCHAU = "Tagesschau";
     public static final String TAGESSCHAU24 = "tagesschau24";
     public static final String WDR = "WDR";
     public static final String ZDF = "ZDF";
@@ -73,5 +74,4 @@ public class Const {
     public static final String ZDF_TIVI = "ZDF-tivi";
 
     public static final String[] SENDER = {DREISAT, ARD, ARTE_DE, ARTE_FR, BR, DW, HR, KIKA, MDR, NDR, ORF, PHOENIX, RBB, SR, SRF, SRF_PODCAST, SWR, WDR, ZDF, ZDF_TIVI};
-
 }

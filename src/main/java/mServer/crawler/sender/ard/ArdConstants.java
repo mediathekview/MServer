@@ -22,7 +22,7 @@ public class ArdConstants {
   public static final String DEFAULT_CLIENT = "ard";
 
   public static final String[] CLIENTS_DAY =
-          new String[] {
+          {
                   "daserste",
                   "br",
                   "hr",
@@ -33,19 +33,22 @@ public class ArdConstants {
                   "sr",
                   "swr",
                   "wdr",
-                  "one",
-                  "alpha",
-                  "tagesschau24",
                   "phoenix"
           };
 
-  public static final String[] CLIENTS = ArrayUtils.add(ArdConstants.CLIENTS_DAY, "funk");
+  public static final String[] CLIENTS = ArrayUtils.addAll(CLIENTS_DAY,
+          "funk",
+          "one",
+          "alpha",
+          "tagesschau24"
+  );
 
-  public static final String[] IGNORED_SENDER = new String[] {"zdf", "kika", "3sat", "arte"};
+  public static final String[] IGNORED_SENDER = {"zdf", "kika", "3sat", "arte"};
 
   public static final String WEBSITE_URL = "https://www.ardmediathek.de/video/%s";
 
   public static final String BASE_URL_SUBTITLES = "https://classic.ardmediathek.de";
 
-  private ArdConstants() {}
+  private ArdConstants() {
+  }
 }

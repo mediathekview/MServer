@@ -23,7 +23,13 @@ public class TagesschauCrawler extends MediathekCrawler {
   private static final Logger LOG = LogManager.getLogger(TagesschauCrawler.class);
 
   public TagesschauCrawler(FilmeSuchen ssearch, int startPrio) {
-    super(ssearch, Const.TAGESSCHAU24, 0, 1, startPrio);
+    super(ssearch, Const.TAGESSCHAU, 0, 1, startPrio);
+  }
+
+  @Override
+  protected synchronized void meldungThreadUndFertig() {
+    mlibFilmeSuchen.meldenFertig(getRunIdentifierBase() + "-" + Const.ARD);
+    super.meldungThreadUndFertig();
   }
 
   @Override
